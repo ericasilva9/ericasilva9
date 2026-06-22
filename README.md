@@ -42,7 +42,6 @@ Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por tra
 ## 📊 Estatísticas do GitHub (Efeito Violeta/Neon)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ericasilva9&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ericasilva9&layout=compact&langs_count=7&theme=tokyonight" />
 </div>
 
