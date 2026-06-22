@@ -1,4 +1,4 @@
-# Olá, eu sou o [Seu Nome]! 👋
+# Olá, eu sou a Erica Silva! 👋
 
 <div align="center">
   <!-- Banner Animado de Boas-Vindas -->
@@ -9,7 +9,7 @@
 
 ## 🚀 Sobre Mim
 
-Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinado por transformar linhas de código em soluções reais, estruturar bancos de dados eficientes e criar arquiteturas de software limpas e escaláveis.
+Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por transformar linhas de código em soluções reais, estruturar bancos de dados eficientes e criar arquiteturas de software limpas e escaláveis.
 
 - 🎓 Graduando em **Engenharia de Software** (CEUB)
 - 💼 Buscando oportunidades para atuar como Desenvolvedor Júnior / Estagiário
