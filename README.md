@@ -1,8 +1,8 @@
-# Olá, eu sou a Erica Silva! 👋
+# Olá, eu sou a Érica Silva! 👋
 
 <div align="center">
   <!-- Banner Animado de Boas-Vindas -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=4B0082&center=true&vCenter=true&width=500&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack;Apaixonado+por+Tecnologia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=4B0082&center=true&vCenter=true&width=500&lines=Estudante+de+Engenharia+de+Software;Desenvolvedora+Full+Stack;Apaixonada+por+Tecnologia" alt="Typing SVG" />
 </div>
 
 ---
@@ -12,7 +12,7 @@
 Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por transformar linhas de código em soluções reais, estruturar bancos de dados eficientes e criar arquiteturas de software limpas e escaláveis.
 
 - 🎓 Graduando em **Engenharia de Software** (CEUB)
-- 💼 Buscando oportunidades para atuar como Desenvolvedor Júnior / Estagiário
+- 💼 Buscando oportunidades para atuar como Desenvolvedora Júnior / Estagiária
 - 🌱 Atualmente aprofundando conhecimentos em **Modelagem de Dados e Arquitetura de Software**
 
 ---
@@ -42,8 +42,8 @@ Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por tra
 ## 📊 Estatísticas do GitHub (Efeito Violeta/Neon)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=[SEU_USER_DO_GITHUB]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[SEU_USER_DO_GITHUB]&layout=compact&langs_count=7&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ericasilva9&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ericasilva9&layout=compact&langs_count=7&theme=tokyonight" />
 </div>
 
 ---
@@ -58,6 +58,6 @@ Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por tra
 <div align="center">
   <p>💡 "O único modo de fazer um bom trabalho é amar o que você faz."</p>
   
-  <!-- Redes Sociais -->
-  < a href="https://linkedin.com/in/[https://www.linkedin.com/in/ericasilva01-?utm_source=share_via&utm_content=profile&utm_medium=member_ios]"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></ a>
+  <!-- Redes Sociais (Lembre de ajustar o link do seu LinkedIn se quiser) -->
+  <a href="https://linkedin.com/in/sua-url-aqui"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
