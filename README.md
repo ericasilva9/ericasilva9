@@ -59,5 +59,5 @@ Olá! Sou estudante de **Engenharia de Software no CEUB**. Sou fascinada por tra
   <p>💡 "O único modo de fazer um bom trabalho é amar o que você faz."</p>
   
   <!-- Redes Sociais (Lembre de ajustar o link do seu LinkedIn se quiser) -->
-  <a href="https://linkedin.com/in/sua-url-aqui"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+  <a href="https://linkedin.com/in/ericasilva01"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
